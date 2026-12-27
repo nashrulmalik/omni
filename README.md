@@ -72,7 +72,6 @@ Replace `text` with `image`, `audio` or `video` to run the other evals.
 
 ## Limitations
 
-- Files are moderated, but files that pass are not yet forwarded to the AI customer, so it only responds to text.
 - The API uses a single static key, which is not suitable for production.
 
 ## Credits
